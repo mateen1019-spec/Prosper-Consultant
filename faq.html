@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQs — Prosper Consultant | Common Questions Answered</title>
+  <meta name="description" content="Find answers to common questions about our services, pricing, and processes. Topics include bookkeeping, US/UK/Pakistan tax, and billing.">
+  <link rel="canonical" href="https://prosperconsultant.com/faq">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=IBM+Plex+Mono:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/design-tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="mainNav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="assets/images/logo-transparent.png" alt="Prosper Consultant Logo">
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <div class="nav__dropdown">
+          <a href="#" class="nav__link">Services <i data-lucide="chevron-down" style="width:16px;height:16px;display:inline;vertical-align:middle;"></i></a>
+          <div class="nav__dropdown-menu">
+            <a href="services/bookkeeping.html" class="nav__dropdown-item"><i data-lucide="book-open"></i> Bookkeeping</a>
+            <a href="services/corporate-services.html" class="nav__dropdown-item"><i data-lucide="building-2"></i> Corporate Services</a>
+            <a href="services/us-tax-filing.html" class="nav__dropdown-item"><i data-lucide="landmark"></i> US Tax Filing</a>
+            <a href="services/uk-tax-filing.html" class="nav__dropdown-item"><i data-lucide="crown"></i> UK Tax Filing</a>
+            <a href="services/pakistan-tax-filing.html" class="nav__dropdown-item"><i data-lucide="flag"></i> Pakistan Tax Filing</a>
+            <a href="services/accounts-payable-receivable.html" class="nav__dropdown-item"><i data-lucide="calculator"></i> AP/AR Management</a>
+            <a href="services/payroll-management.html" class="nav__dropdown-item"><i data-lucide="users"></i> Payroll Management</a>
+          </div>
+        </div>
+        <a href="testimonials.html" class="nav__link">Testimonials</a>
+        <a href="faq.html" class="nav__link nav__link--active">FAQs</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <div class="nav__cta">
+          <a href="contact.html" class="btn btn--accent btn--sm">Book a Consultation</a>
+        </div>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <span class="eyebrow" data-aos="fade-up">FAQS</span>
+      <h1 class="page-hero__title" data-aos="fade-up" data-aos-delay="100">Questions? We've Got Answers.</h1>
+      <p class="page-hero__subtitle" data-aos="fade-up" data-aos-delay="200">
+        Find clear answers about our services, regulatory compliance, billing, and how we work with clients.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ CATEGORIES & ACCORDION ===== -->
+  <section class="section">
+    <div class="container container--narrow">
+      
+      <!-- Category Filter Buttons -->
+      <div class="faq-categories" data-aos="fade-up">
+        <button class="faq-category-btn faq-category-btn--active" data-category="all">All</button>
+        <button class="faq-category-btn" data-category="general">General</button>
+        <button class="faq-category-btn" data-category="us-tax">US Tax</button>
+        <button class="faq-category-btn" data-category="uk-tax">UK Tax</button>
+        <button class="faq-category-btn" data-category="pk-tax">Pakistan Tax</button>
+        <button class="faq-category-btn" data-category="billing">Billing</button>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="accordion" data-aos="fade-up" data-aos-delay="100">
+        
+        <!-- General Category -->
+        <div class="accordion__item" data-category="general">
+          <button class="accordion__header">
+            What services does Prosper Consultant offer?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              We provide comprehensive financial services including bookkeeping, corporate services (company formation and compliance), tax filing for the US, UK, and Pakistan, accounts payable and receivable management, and payroll management. Our services are designed for businesses of all sizes, from freelancers to established corporations.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="general">
+          <button class="accordion__header">
+            How do I get started with Prosper Consultant?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Getting started is simple. Book a free consultation through our website or contact us directly via WhatsApp. During the consultation, we'll discuss your needs, recommend the right services, and outline a clear onboarding plan. Most clients are fully onboarded within one week.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="general">
+          <button class="accordion__header">
+            Do you work with businesses outside the US, UK, and Pakistan?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              While our core expertise covers US, UK, and Pakistani tax jurisdictions, we work with businesses globally that have operations, subsidiaries, or tax obligations in these three countries. If your business touches any of these markets, we can likely help.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="general">
+          <button class="accordion__header">
+            What software platforms do you use?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              We are certified partners of QuickBooks and Xero, and we also work with FreshBooks, Wave, and other major accounting platforms. We can adapt to your existing setup or recommend the best platform for your business size.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="general">
+          <button class="accordion__header">
+            Is my financial data secure with Prosper Consultant?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Absolutely. We use bank-level encryption for all data transfers, work on secure cloud platforms, and follow strict data protection protocols compliant with GDPR, US data privacy standards, and Pakistani regulations. Your data is never shared with third parties.
+            </div>
+          </div>
+        </div>
+
+        <!-- US Tax Category -->
+        <div class="accordion__item" data-category="us-tax">
+          <button class="accordion__header">
+            What types of US tax returns do you file?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              We handle individual (1040), business (1120, 1120-S, 1065), partnership, and non-profit tax returns. We also handle quarterly estimated tax payments, state tax filings, and IRS correspondence.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="us-tax">
+          <button class="accordion__header">
+            Can you help with IRS audits or notices?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Yes. Our team has extensive experience responding to IRS notices, managing audits, and resolving tax disputes. We will represent your interests and work to achieve the best possible outcome.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="us-tax">
+          <button class="accordion__header">
+            What are the key US tax deadlines I should know?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Individual returns are due April 15, C-Corporation returns are due April 15, S-Corp and Partnership returns are due March 15, and quarterly estimated payments are due April 15, June 15, September 15, and January 15. We track all deadlines for our clients and send reminders well in advance.
+            </div>
+          </div>
+        </div>
+
+        <!-- UK Tax Category -->
+        <div class="accordion__item" data-category="uk-tax">
+          <button class="accordion__header">
+            Do you handle both personal and business UK tax?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Yes. We file Self Assessment returns for individuals and sole traders, Corporation Tax returns for limited companies, VAT returns, and PAYE submissions. We also provide guidance on Making Tax Digital (MTD) compliance.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="uk-tax">
+          <button class="accordion__header">
+            What is Making Tax Digital and do I need to comply?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Making Tax Digital (MTD) is HMRC's initiative requiring businesses to keep digital records and submit returns using compatible software. Most VAT-registered businesses are already required to comply, and income tax MTD is being rolled out. We ensure your systems are MTD-compliant.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="uk-tax">
+          <button class="accordion__header">
+            When is the UK Self Assessment deadline?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              The online UK Self Assessment deadline is January 31 following the end of the tax year (April 5). Paper returns are due by October 31. We recommend starting the process early, ideally by November, to avoid last-minute stress.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pakistan Tax Category -->
+        <div class="accordion__item" data-category="pk-tax">
+          <button class="accordion__header">
+            Can you handle FBR filings and NTN registration?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Yes. We manage all FBR-related filings including income tax returns, sales tax returns, withholding tax statements, and NTN/STRN registration. Our team is well-versed in Pakistan's tax laws and FBR Iris portal procedures.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="pk-tax">
+          <button class="accordion__header">
+            Do you help with company incorporation in Pakistan?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Absolutely. Our corporate services include SECP registration, company formation (Private Limited, Single Member), NTN and sales tax registration, and ongoing compliance filings. We handle the paperwork so you can focus on your business.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="pk-tax">
+          <button class="accordion__header">
+            What are the Pakistan tax filing deadlines?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Individual income tax returns are due September 30, corporate returns are due December 31 (for June year-end companies), and sales tax returns are due monthly by the 18th. Withholding tax statements are due quarterly. We manage all deadlines for our clients.
+            </div>
+          </div>
+        </div>
+
+        <!-- Billing Category -->
+        <div class="accordion__item" data-category="billing">
+          <button class="accordion__header">
+            How does your pricing work?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              We offer flexible pricing based on your needs. Most services are available as monthly retainers or per-project fees. During your free consultation, we'll provide a transparent quote tailored to your business size, complexity, and service requirements. No hidden fees, ever.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="billing">
+          <button class="accordion__header">
+            Do you offer packages for multiple services?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              Yes. Clients who bundle services — for example, bookkeeping plus tax filing — receive preferred pricing. We also offer annual payment discounts. Ask about our bundled packages during your consultation.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-category="billing">
+          <button class="accordion__header">
+            What is your cancellation policy?
+            <i data-lucide="plus" class="accordion__icon"></i>
+          </button>
+          <div class="accordion__body">
+            <div class="accordion__content">
+              We believe in earning your business every month. Monthly retainer clients can cancel with 30 days' notice. There are no long-term lock-in contracts. We're confident you'll stay because of our service quality, not contractual obligations.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="section" data-aos="fade-up">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-banner__content">
+          <h2>Still Have Questions?</h2>
+          <p>Our team is happy to help. Reach out for a free, no-obligation conversation about your financial needs.</p>
+          <a href="contact.html" class="btn btn--accent btn--lg">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img src="assets/images/logo-transparent.png" alt="Prosper Consultant Logo">
+          </div>
+          <p class="footer__desc">Professional bookkeeping, tax filing, and financial consulting for businesses across the US, UK, and Pakistan.</p>
+          <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services/bookkeeping.html" class="footer__link">Bookkeeping</a>
+            <a href="services/corporate-services.html" class="footer__link">Corporate Services</a>
+            <a href="services/us-tax-filing.html" class="footer__link">US Tax Filing</a>
+            <a href="services/uk-tax-filing.html" class="footer__link">UK Tax Filing</a>
+            <a href="services/pakistan-tax-filing.html" class="footer__link">Pakistan Tax Filing</a>
+            <a href="services/accounts-payable-receivable.html" class="footer__link">AP/AR Management</a>
+            <a href="services/payroll-management.html" class="footer__link">Payroll Management</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <div class="footer__links">
+            <a href="about.html" class="footer__link">About Us</a>
+            <a href="testimonials.html" class="footer__link">Testimonials</a>
+            <a href="faq.html" class="footer__link">FAQs</a>
+            <a href="contact.html" class="footer__link">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <div class="footer__contact-item">
+              <i data-lucide="mail"></i>
+              <span><a href="mailto:info@prosperconsultant.com" class="footer__link">info@prosperconsultant.com</a></span>
+            </div>
+            <div class="footer__contact-item">
+              <i data-lucide="phone"></i>
+              <span><a href="tel:+923139522444" class="footer__link">+92-3139522444</a><br><a href="tel:+9203088777703" class="footer__link">+92-03088777703</a></span>
+            </div>
+            <div class="footer__contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>Alhaj Plaza, 1st Floor Flat No. 4, Haji Abad Charsada Road, Peshawar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Prosper Consultant. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-of-service.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+  <a href="https://wa.me/923139522444" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- ===== COOKIE CONSENT BANNER ===== -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-banner__inner">
+      <p class="cookie-banner__text">We use cookies to enhance your experience. By continuing to visit this site, you agree to our use of cookies. <a href="privacy-policy.html">Learn more</a></p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--sm btn--primary" id="cookieAccept">Accept</button>
+        <button class="btn btn--sm btn--ghost" id="cookieDecline">Decline</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

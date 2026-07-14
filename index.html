@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prosper Consultant — Bookkeeping, Tax Filing & Financial Consulting</title>
+  <meta name="description" content="Prosper Consultant provides premium bookkeeping, corporate services, tax filing (US, UK, Pakistan), AP/AR management, and payroll services for businesses worldwide.">
+  <link rel="canonical" href="https://prosperconsultant.com">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=IBM+Plex+Mono:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/design-tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/pages.css">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Prosper Consultant",
+    "description": "Professional bookkeeping, tax filing, and financial consulting services for businesses in the US, UK, and Pakistan.",
+    "url": "https://prosperconsultant.com",
+    "telephone": "+92-3139522444",
+    "email": "info@prosperconsultant.com",
+    "areaServed": [
+      { "@type": "Country", "name": "United States" },
+      { "@type": "Country", "name": "United Kingdom" },
+      { "@type": "Country", "name": "Pakistan" }
+    ],
+    "serviceType": ["Bookkeeping", "Tax Filing", "Corporate Services", "Payroll Management", "Accounts Payable", "Accounts Receivable"],
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════════════ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="assets/images/logo-transparent.png" alt="Prosper Consultant Logo">
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html" class="nav__link nav__link--active">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <div class="nav__dropdown">
+          <a href="#" class="nav__link">Services <i data-lucide="chevron-down" style="width:16px;height:16px;display:inline;vertical-align:middle;"></i></a>
+          <div class="nav__dropdown-menu">
+            <a href="services/bookkeeping.html" class="nav__dropdown-item"><i data-lucide="book-open"></i> Bookkeeping</a>
+            <a href="services/corporate-services.html" class="nav__dropdown-item"><i data-lucide="building-2"></i> Corporate Services</a>
+            <a href="services/us-tax-filing.html" class="nav__dropdown-item"><i data-lucide="landmark"></i> US Tax Filing</a>
+            <a href="services/uk-tax-filing.html" class="nav__dropdown-item"><i data-lucide="crown"></i> UK Tax Filing</a>
+            <a href="services/pakistan-tax-filing.html" class="nav__dropdown-item"><i data-lucide="flag"></i> Pakistan Tax Filing</a>
+            <a href="services/accounts-payable-receivable.html" class="nav__dropdown-item"><i data-lucide="calculator"></i> AP/AR Management</a>
+            <a href="services/payroll-management.html" class="nav__dropdown-item"><i data-lucide="users"></i> Payroll Management</a>
+          </div>
+        </div>
+        <a href="testimonials.html" class="nav__link">Testimonials</a>
+        <a href="faq.html" class="nav__link">FAQs</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <div class="nav__cta">
+          <a href="contact.html" class="btn btn--accent btn--sm">Book a Consultation</a>
+        </div>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO SECTION — 3D Background
+       ═══════════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <!-- Three.js canvas container -->
+    <div class="three-canvas-container" id="heroCanvas">
+      <div class="three-fallback"></div>
+    </div>
+    <!-- Gradient fallback behind 3D -->
+    <div class="hero__gradient"></div>
+
+    <div class="container hero__content">
+      <div class="hero__eyebrow">
+        <span class="eyebrow">Financial Excellence, Simplified</span>
+        <div class="ledger-line ledger-line--medium"></div>
+      </div>
+      <h1 class="hero__title">
+        Your Finances<br>Deserve to <span>Prosper</span>
+      </h1>
+      <p class="hero__subtitle">
+        Premium bookkeeping, tax filing, and financial consulting for businesses across the US, UK, and Pakistan. One team, three markets, zero compromise.
+      </p>
+      <div class="hero__actions">
+        <a href="contact.html" class="btn btn--accent btn--lg">Book a Free Consultation</a>
+        <a href="#services" class="btn btn--outline-light btn--lg">Explore Services</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <i data-lucide="chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       TRUST BAR
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section--sm section--alt" data-aos="fade-up">
+    <div class="container">
+      <div class="trust-bar">
+        <div class="trust-bar__item">
+          <i data-lucide="check-circle"></i>
+          <span>QuickBooks ProAdvisor</span>
+        </div>
+        <div class="trust-bar__item">
+          <i data-lucide="check-circle"></i>
+          <span>Xero Certified</span>
+        </div>
+        <div class="trust-bar__item">
+          <i data-lucide="check-circle"></i>
+          <span>ICAP Member</span>
+        </div>
+        <div class="trust-bar__item">
+          <i data-lucide="check-circle"></i>
+          <span>FBR Registered</span>
+        </div>
+        <div class="trust-bar__item">
+          <i data-lucide="check-circle"></i>
+          <span>500+ Clients Served</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       SERVICES GRID
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow">What We Do</span>
+        <h2>Comprehensive Financial Services</h2>
+        <div class="ledger-line ledger-line--short ledger-line--center ledger-line--section"></div>
+        <p>From daily bookkeeping to complex cross-border tax filings, we handle every facet of your financial operations with precision and care.</p>
+      </div>
+
+      <div class="grid grid--3" style="grid-template-columns: repeat(3, 1fr);">
+        <!-- Bookkeeping -->
+        <a href="services/bookkeeping.html" class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-card__icon">
+            <i data-lucide="book-open"></i>
+          </div>
+          <h3 class="service-card__title">Bookkeeping</h3>
+          <p class="service-card__desc">Accurate, real-time financial records that keep your business audit-ready and your decisions data-driven.</p>
+          <span class="service-card__link">Learn More <i data-lucide="arrow-right"></i></span>
+        </a>
+
+        <!-- Corporate Services -->
+        <a href="services/corporate-services.html" class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card__icon">
+            <i data-lucide="building-2"></i>
+          </div>
+          <h3 class="service-card__title">Corporate Services</h3>
+          <p class="service-card__desc">Company formation, compliance management, and registered agent services across multiple jurisdictions.</p>
+          <span class="service-card__link">Learn More <i data-lucide="arrow-right"></i></span>
+        </a>
+
+        <!-- US Tax Filing -->
+        <a href="services/us-tax-filing.html" class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card__icon">
+            <i data-lucide="landmark"></i>
+          </div>
+          <h3 class="service-card__title">US Tax Filing</h3>
+          <p class="service-card__desc">Federal and state tax preparation for individuals, businesses, and partnerships — fully IRS-compliant.</p>
+          <span class="service-card__link">Learn More <i data-lucide="arrow-right"></i></span>
+        </a>
+
+        <!-- UK Tax Filing -->
+        <a href="services/uk-tax-filing.html" class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-card__icon">
+            <i data-lucide="crown"></i>
+          </div>
+          <h3 class="service-card__title">UK Tax Filing</h3>
+          <p class="service-card__desc">Self Assessment, Corporation Tax, VAT returns, and MTD compliance — handled by HMRC-experienced professionals.</p>
+          <span class="service-card__link">Learn More <i data-lucide="arrow-right"></i></span>
+        </a>
+
+        <!-- Pakistan Tax Filing -->
+        <a href="services/pakistan-tax-filing.html" class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card__icon">
+            <i data-lucide="flag"></i>
+          </div>
+          <h3 class="service-card__title">Pakistan Tax Filing</h3>
+          <p class="service-card__desc">FBR income tax, sales tax, and withholding tax filings — with deep local expertise and NTN registration support.</p>
+          <span class="service-card__link">Learn More <i data-lucide="arrow-right"></i></span>
+        </a>
+
+        <!-- AP/AR Management -->
+        <a href="services/accounts-payable-receivable.html" class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card__icon">
+            <i data-lucide="calculator"></i>
+          </div>
+          <h3 class="service-card__title">AP/AR Management</h3>
+          <p class="service-card__desc">Streamlined invoicing, payment tracking, and collections that keep your cash flow healthy and predictable.</p>
+          <span class="service-card__link">Learn More <i data-lucide="arrow-right"></i></span>
+        </a>
+      </div>
+
+      <!-- Payroll — full width card at bottom -->
+      <div style="margin-top: var(--space-8); max-width: 440px; margin-left: auto; margin-right: auto;">
+        <a href="services/payroll-management.html" class="service-card" data-aos="fade-up">
+          <div class="service-card__icon">
+            <i data-lucide="users"></i>
+          </div>
+          <h3 class="service-card__title">Payroll Management</h3>
+          <p class="service-card__desc">End-to-end payroll processing, tax withholding, and compliance for teams across all three jurisdictions.</p>
+          <span class="service-card__link">Learn More <i data-lucide="arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       WHY PROSPER CONSULTANT
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section section--alt" id="why-us">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow">Why Choose Us</span>
+        <h2>The Prosper Advantage</h2>
+        <div class="ledger-line ledger-line--short ledger-line--center ledger-line--section"></div>
+        <p>We're not just another accounting firm. Here's what sets us apart from the rest.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-card__icon">
+            <i data-lucide="globe"></i>
+          </div>
+          <div>
+            <h4 class="feature-card__title">Three Markets, One Team</h4>
+            <p class="feature-card__desc">Navigate US, UK, and Pakistani tax regulations with a single, coordinated team that understands cross-border complexity.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card__icon">
+            <i data-lucide="shield-check"></i>
+          </div>
+          <div>
+            <h4 class="feature-card__title">Certified & Compliant</h4>
+            <p class="feature-card__desc">QuickBooks ProAdvisor, Xero Certified, ICAP Member, and FBR Registered Agent. Your finances are in qualified hands.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-card__icon">
+            <i data-lucide="clock"></i>
+          </div>
+          <div>
+            <h4 class="feature-card__title">Proactive, Not Reactive</h4>
+            <p class="feature-card__desc">We don't wait for deadlines to approach. Our systems track every obligation and alert you well in advance.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card__icon">
+            <i data-lucide="trending-up"></i>
+          </div>
+          <div>
+            <h4 class="feature-card__title">Growth-Focused Insights</h4>
+            <p class="feature-card__desc">Beyond compliance — we provide financial insights and reporting that help you make smarter business decisions.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-card__icon">
+            <i data-lucide="lock"></i>
+          </div>
+          <div>
+            <h4 class="feature-card__title">Bank-Level Security</h4>
+            <p class="feature-card__desc">Your financial data is encrypted, protected, and never shared. We follow GDPR, US privacy, and Pakistani data protection standards.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card__icon">
+            <i data-lucide="headphones"></i>
+          </div>
+          <div>
+            <h4 class="feature-card__title">Dedicated Support</h4>
+            <p class="feature-card__desc">Every client gets a dedicated account manager. Questions answered within 2 business hours, not days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       PROCESS — HOW IT WORKS
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow">How It Works</span>
+        <h2>Get Started in Four Simple Steps</h2>
+        <div class="ledger-line ledger-line--short ledger-line--center ledger-line--section"></div>
+      </div>
+
+      <div class="process-steps" data-aos="fade-up">
+        <div class="process-step">
+          <div class="process-step__number">01</div>
+          <h4 class="process-step__title">Book a Consultation</h4>
+          <p class="process-step__desc">Schedule a free 30-minute call. We'll learn about your business, your pain points, and your goals.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step__number">02</div>
+          <h4 class="process-step__title">Get Your Plan</h4>
+          <p class="process-step__desc">We'll recommend the right services and provide a transparent, no-surprise quote tailored to your needs.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step__number">03</div>
+          <h4 class="process-step__title">Seamless Onboarding</h4>
+          <p class="process-step__desc">We connect to your existing tools, set up secure access, and start working — most clients are live within a week.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step__number">04</div>
+          <h4 class="process-step__title">Ongoing Excellence</h4>
+          <p class="process-step__desc">Regular reporting, proactive compliance, and a dedicated manager who keeps everything running smoothly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       STAT COUNTERS
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section section--dark" id="stats">
+    <div class="container">
+      <div class="stats">
+        <div class="stat" data-aos="fade-up" data-aos-delay="0">
+          <div class="stat__number">
+            <span class="counter" data-target="10">0</span><span class="stat__suffix">+</span>
+          </div>
+          <p class="stat__label">Years Active</p>
+        </div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat__number">
+            <span class="counter" data-target="500">0</span><span class="stat__suffix">+</span>
+          </div>
+          <p class="stat__label">Clients Served</p>
+        </div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat__number">
+            <span class="counter" data-target="3">0</span>
+          </div>
+          <p class="stat__label">Countries Served</p>
+        </div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat__number">
+            <span class="counter" data-target="99">0</span><span class="stat__suffix">%</span>
+          </div>
+          <p class="stat__label">On-Time Filing Rate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       TESTIMONIALS CAROUSEL
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow">Testimonials</span>
+        <h2>What Our Clients Say</h2>
+        <div class="ledger-line ledger-line--short ledger-line--center ledger-line--section"></div>
+      </div>
+
+      <div class="carousel" data-aos="fade-up" tabindex="0" aria-label="Client testimonials">
+        <div class="carousel__track">
+          <!-- Slide 1 -->
+          <div class="carousel__slide">
+            <div class="testimonial">
+              <div class="testimonial__stars">
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+              </div>
+              <p class="testimonial__quote">Prosper Consultant transformed our bookkeeping from a monthly headache into a seamless process. Their team catches discrepancies we'd never notice and keeps our books audit-ready year-round.</p>
+              <div class="testimonial__author">
+                <div class="testimonial__avatar">JC</div>
+                <div>
+                  <p class="testimonial__name">James Cooper</p>
+                  <p class="testimonial__role">CEO, Cooper & Associates LLC</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel__slide">
+            <div class="testimonial">
+              <div class="testimonial__stars">
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+              </div>
+              <p class="testimonial__quote">Filing taxes across the US and Pakistan used to be a nightmare. Prosper Consultant handles both jurisdictions flawlessly. Their knowledge of cross-border tax obligations saved us over $30,000 last year.</p>
+              <div class="testimonial__author">
+                <div class="testimonial__avatar">AK</div>
+                <div>
+                  <p class="testimonial__name">Ayesha Khan</p>
+                  <p class="testimonial__role">Founder, TechBridge Solutions</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel__slide">
+            <div class="testimonial">
+              <div class="testimonial__stars">
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+              </div>
+              <p class="testimonial__quote">As a freelancer, I dreaded tax season. Prosper Consultant made it painless. They found deductions I didn't know existed and filed everything on time. I've recommended them to every freelancer I know.</p>
+              <div class="testimonial__author">
+                <div class="testimonial__avatar">MT</div>
+                <div>
+                  <p class="testimonial__name">Michael Torres</p>
+                  <p class="testimonial__role">Independent Consultant</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel__slide">
+            <div class="testimonial">
+              <div class="testimonial__stars">
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+                <i data-lucide="star" style="fill: var(--color-accent); stroke: var(--color-accent);"></i>
+              </div>
+              <p class="testimonial__quote">Our accounts receivable was a mess — late invoices, missed follow-ups, inconsistent cash flow. Within two months of working with Prosper, our collection rate improved by 40%. Game-changer.</p>
+              <div class="testimonial__author">
+                <div class="testimonial__avatar">RS</div>
+                <div>
+                  <p class="testimonial__name">Rachel Siddiqui</p>
+                  <p class="testimonial__role">CFO, Pinnacle Trading</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Controls -->
+        <div class="carousel__controls">
+          <button class="carousel__btn carousel__btn--prev" aria-label="Previous testimonial">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <div class="carousel__dots"></div>
+          <button class="carousel__btn carousel__btn--next" aria-label="Next testimonial">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       CTA BANNER
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section" data-aos="fade-up">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-banner__content">
+          <h2>Ready to Take Control of Your Finances?</h2>
+          <p>Book a free consultation and discover how Prosper Consultant can simplify your financial operations and help your business grow.</p>
+          <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+            <a href="contact.html" class="btn btn--accent btn--lg">Book a Free Consultation</a>
+            <a href="#services" class="btn btn--outline-light btn--lg">View Our Services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img src="assets/images/logo-transparent.png" alt="Prosper Consultant Logo">
+          </div>
+          <p class="footer__desc">Professional bookkeeping, tax filing, and financial consulting for businesses across the US, UK, and Pakistan.</p>
+          <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services/bookkeeping.html" class="footer__link">Bookkeeping</a>
+            <a href="services/corporate-services.html" class="footer__link">Corporate Services</a>
+            <a href="services/us-tax-filing.html" class="footer__link">US Tax Filing</a>
+            <a href="services/uk-tax-filing.html" class="footer__link">UK Tax Filing</a>
+            <a href="services/pakistan-tax-filing.html" class="footer__link">Pakistan Tax Filing</a>
+            <a href="services/accounts-payable-receivable.html" class="footer__link">AP/AR Management</a>
+            <a href="services/payroll-management.html" class="footer__link">Payroll Management</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <div class="footer__links">
+            <a href="about.html" class="footer__link">About Us</a>
+            <a href="testimonials.html" class="footer__link">Testimonials</a>
+            <a href="faq.html" class="footer__link">FAQs</a>
+            <a href="contact.html" class="footer__link">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <div class="footer__contact-item">
+              <i data-lucide="mail"></i>
+              <span><a href="mailto:info@prosperconsultant.com" class="footer__link">info@prosperconsultant.com</a></span>
+            </div>
+            <div class="footer__contact-item">
+              <i data-lucide="phone"></i>
+              <span><a href="tel:+923139522444" class="footer__link">+92-3139522444</a><br><a href="tel:+9203088777703" class="footer__link">+92-03088777703</a></span>
+            </div>
+            <div class="footer__contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>Alhaj Plaza, 1st Floor Flat No. 4, Haji Abad Charsada Road, Peshawar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Prosper Consultant. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-of-service.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════
+       WHATSAPP FLOATING BUTTON
+       ═══════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/923139522444" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- ═══════════════════════════════════════════════════════
+       COOKIE CONSENT BANNER
+       ═══════════════════════════════════════════════════════ -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-banner__inner">
+      <p class="cookie-banner__text">We use cookies to enhance your experience. By continuing to visit this site, you agree to our use of cookies. <a href="privacy-policy.html">Learn more</a></p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--sm btn--primary" id="cookieAccept">Accept</button>
+        <button class="btn btn--sm btn--ghost" id="cookieDecline">Decline</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       SCRIPTS
+       ═══════════════════════════════════════════════════════ -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Three.js Hero -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module">
+    import { initHeroScene } from './js/three-hero.js';
+    initHeroScene('heroCanvas');
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Prosper Consultant | Our Story & Team</title>
+  <meta name="description" content="Learn about Prosper Consultant's mission to simplify financial management for businesses in the US, UK, and Pakistan. Meet our expert team.">
+  <link rel="canonical" href="https://prosperconsultant.com/about">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=IBM+Plex+Mono:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/design-tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/pages.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Prosper Consultant",
+    "description": "Professional bookkeeping, tax filing, and financial consulting services.",
+    "url": "https://prosperconsultant.com",
+    "areaServed": ["US", "UK", "PK"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="mainNav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="assets/images/logo-transparent.png" alt="Prosper Consultant Logo">
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link nav__link--active">About</a>
+        <div class="nav__dropdown">
+          <a href="#" class="nav__link">Services <i data-lucide="chevron-down" style="width:16px;height:16px;display:inline;vertical-align:middle;"></i></a>
+          <div class="nav__dropdown-menu">
+            <a href="services/bookkeeping.html" class="nav__dropdown-item"><i data-lucide="book-open"></i> Bookkeeping</a>
+            <a href="services/corporate-services.html" class="nav__dropdown-item"><i data-lucide="building-2"></i> Corporate Services</a>
+            <a href="services/us-tax-filing.html" class="nav__dropdown-item"><i data-lucide="landmark"></i> US Tax Filing</a>
+            <a href="services/uk-tax-filing.html" class="nav__dropdown-item"><i data-lucide="crown"></i> UK Tax Filing</a>
+            <a href="services/pakistan-tax-filing.html" class="nav__dropdown-item"><i data-lucide="flag"></i> Pakistan Tax Filing</a>
+            <a href="services/accounts-payable-receivable.html" class="nav__dropdown-item"><i data-lucide="calculator"></i> AP/AR Management</a>
+            <a href="services/payroll-management.html" class="nav__dropdown-item"><i data-lucide="users"></i> Payroll Management</a>
+          </div>
+        </div>
+        <a href="testimonials.html" class="nav__link">Testimonials</a>
+        <a href="faq.html" class="nav__link">FAQs</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <div class="nav__cta">
+          <a href="contact.html" class="btn btn--accent btn--sm">Book a Consultation</a>
+        </div>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+
+    <!-- ===== 1. PAGE HERO ===== -->
+    <section class="page-hero page-hero--emerald" data-aos="fade-up">
+      <div class="container">
+        <span class="page-hero__eyebrow">OUR STORY</span>
+        <h1 class="page-hero__title">Built on Trust, Driven by Growth</h1>
+        <p class="page-hero__subtitle">From a small team with big ambitions to a trusted financial partner serving clients across three countries.</p>
+      </div>
+    </section>
+
+    <!-- ===== 2. COMPANY STORY ===== -->
+    <section class="section" data-aos="fade-up">
+      <div class="container">
+        <div class="about-story">
+          <div class="about-story__content">
+            <h2 class="section__title">Our Journey</h2>
+            <div class="ledger-line"></div>
+            <p>Founded in 2015, Prosper Consultant began with a simple mission: make professional financial management accessible to businesses of every size. What started as a one-person bookkeeping operation in Pakistan has grown into a full-service financial consulting firm serving over 500 clients worldwide.</p>
+            <p>Our founder recognized that small and mid-sized businesses across the US, UK, and Pakistan shared a common challenge — navigating complex tax regulations and financial compliance without the resources of a large corporation. Prosper Consultant was built to bridge that gap.</p>
+            <p>Today, we combine deep regulatory expertise across three markets with modern cloud-based tools, delivering the kind of financial clarity and compliance that lets our clients focus on what they do best: growing their businesses.</p>
+          </div>
+          <div class="about-story__image" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/images/corporate-meeting.jpg" alt="Prosper Consultant Boardroom Meeting">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. 3D TIMELINE ===== -->
+    <section class="section section--alt" id="timelineSection" data-aos="fade-up">
+      <div class="container">
+        <h2 class="section__title">Milestones That Matter</h2>
+        <div class="ledger-line"></div>
+        <div id="timelineCanvas" class="three-timeline-container">
+          <div class="three-fallback"></div>
+        </div>
+        <div class="timeline-milestone-card" id="milestoneCard">
+          <span class="timeline-milestone-card__year"></span>
+          <span class="timeline-milestone-card__title"></span>
+          <span class="timeline-milestone-card__desc"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. LEADERSHIP TEAM ===== -->
+    <section class="section section--alt" data-aos="fade-up">
+      <div class="container">
+        <h2 class="section__title">Meet Our Team</h2>
+        <div class="ledger-line"></div>
+        <div class="team-grid">
+
+          <div class="team-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="team-card__avatar">
+              <img src="assets/images/team-ceo.jpg" alt="Ahmad Hassan Portrait">
+            </div>
+            <h3 class="team-card__name">Ahmad Hassan</h3>
+            <p class="team-card__role">Founder &amp; CEO</p>
+            <p class="team-card__bio">A Chartered Accountant with over 15 years of experience in international tax compliance and financial consulting. Ahmad founded Prosper Consultant to bring big-firm expertise to growing businesses.</p>
+          </div>
+
+          <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-card__avatar">
+              <img src="assets/images/team-tax-lead.jpg" alt="Sarah Mitchell Portrait">
+            </div>
+            <h3 class="team-card__name">Sarah Mitchell</h3>
+            <p class="team-card__role">Head of US &amp; UK Tax</p>
+            <p class="team-card__bio">CPA and former Big Four professional specializing in cross-border tax strategy. Sarah leads our international tax practice and ensures compliance across jurisdictions.</p>
+          </div>
+
+          <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-card__avatar">
+              <img src="assets/images/team-ops-director.jpg" alt="Fatima Zahra Portrait">
+            </div>
+            <h3 class="team-card__name">Fatima Zahra</h3>
+            <p class="team-card__role">Director of Operations</p>
+            <p class="team-card__bio">With a decade of experience in financial operations, Fatima oversees our bookkeeping, AP/AR, and payroll divisions, ensuring every client receives consistent, high-quality service.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. CORE VALUES ===== -->
+    <section class="section" data-aos="fade-up">
+      <div class="container">
+        <h2 class="section__title">What We Stand For</h2>
+        <div class="ledger-line"></div>
+        <div class="values-grid">
+
+          <div class="value-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="value-card__icon">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <h3 class="value-card__title">Integrity</h3>
+            <p class="value-card__desc">We handle your finances with the same care and transparency we'd expect for our own. No shortcuts, no surprises.</p>
+          </div>
+
+          <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="value-card__icon">
+              <i data-lucide="target"></i>
+            </div>
+            <h3 class="value-card__title">Precision</h3>
+            <p class="value-card__desc">Every number matters. Our processes are built for accuracy, from daily bookkeeping to complex multi-jurisdictional filings.</p>
+          </div>
+
+          <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="value-card__icon">
+              <i data-lucide="trending-up"></i>
+            </div>
+            <h3 class="value-card__title">Growth</h3>
+            <p class="value-card__desc">Your success is our success. We don't just manage your books — we provide insights that help your business prosper.</p>
+          </div>
+
+          <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="value-card__icon">
+              <i data-lucide="globe"></i>
+            </div>
+            <h3 class="value-card__title">Global Reach</h3>
+            <p class="value-card__desc">One team, three countries. We navigate US, UK, and Pakistani regulations so you can focus on your business, not borders.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. CERTIFICATIONS ===== -->
+    <section class="section section--alt" data-aos="fade-up">
+      <div class="container">
+        <h2 class="section__title">Certifications &amp; Partnerships</h2>
+        <div class="ledger-line"></div>
+        <div class="certifications">
+
+          <div class="cert-badge" data-aos="fade-up" data-aos-delay="0">
+            <i data-lucide="shield-check"></i>
+            <span>QuickBooks ProAdvisor</span>
+          </div>
+
+          <div class="cert-badge" data-aos="fade-up" data-aos-delay="50">
+            <i data-lucide="shield-check"></i>
+            <span>Xero Certified</span>
+          </div>
+
+          <div class="cert-badge" data-aos="fade-up" data-aos-delay="100">
+            <i data-lucide="award"></i>
+            <span>ICAP Member</span>
+          </div>
+
+          <div class="cert-badge" data-aos="fade-up" data-aos-delay="150">
+            <i data-lucide="shield-check"></i>
+            <span>FBR Registered Agent</span>
+          </div>
+
+          <div class="cert-badge" data-aos="fade-up" data-aos-delay="200">
+            <i data-lucide="award"></i>
+            <span>ACCA Qualified</span>
+          </div>
+
+          <div class="cert-badge" data-aos="fade-up" data-aos-delay="250">
+            <i data-lucide="shield-check"></i>
+            <span>IRS PTIN Holder</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. CTA BANNER ===== -->
+    <section class="cta-banner" data-aos="fade-up">
+      <div class="container">
+        <h2 class="cta-banner__title">Ready to Work With a Team That Gets It?</h2>
+        <p class="cta-banner__desc">Schedule a free consultation and discover how Prosper Consultant can simplify your financial management.</p>
+        <a href="contact.html" class="btn btn--accent btn--lg">Book a Free Consultation</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img src="assets/images/logo-transparent.png" alt="Prosper Consultant Logo">
+          </div>
+          <p class="footer__desc">Professional bookkeeping, tax filing, and financial consulting for businesses across the US, UK, and Pakistan.</p>
+          <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services/bookkeeping.html" class="footer__link">Bookkeeping</a>
+            <a href="services/corporate-services.html" class="footer__link">Corporate Services</a>
+            <a href="services/us-tax-filing.html" class="footer__link">US Tax Filing</a>
+            <a href="services/uk-tax-filing.html" class="footer__link">UK Tax Filing</a>
+            <a href="services/pakistan-tax-filing.html" class="footer__link">Pakistan Tax Filing</a>
+            <a href="services/accounts-payable-receivable.html" class="footer__link">AP/AR Management</a>
+            <a href="services/payroll-management.html" class="footer__link">Payroll Management</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <div class="footer__links">
+            <a href="about.html" class="footer__link">About Us</a>
+            <a href="testimonials.html" class="footer__link">Testimonials</a>
+            <a href="faq.html" class="footer__link">FAQs</a>
+            <a href="contact.html" class="footer__link">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <div class="footer__contact-item">
+              <i data-lucide="mail"></i>
+              <span><a href="mailto:info@prosperconsultant.com" class="footer__link">info@prosperconsultant.com</a></span>
+            </div>
+            <div class="footer__contact-item">
+              <i data-lucide="phone"></i>
+              <span><a href="tel:+923139522444" class="footer__link">+92-3139522444</a><br><a href="tel:+9203088777703" class="footer__link">+92-03088777703</a></span>
+            </div>
+            <div class="footer__contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>Alhaj Plaza, 1st Floor Flat No. 4, Haji Abad Charsada Road, Peshawar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Prosper Consultant. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-of-service.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP BUTTON ===== -->
+  <a href="https://wa.me/923139522444" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- ===== COOKIE BANNER ===== -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-banner__inner">
+      <p class="cookie-banner__text">We use cookies to enhance your experience. By continuing to visit this site, you agree to our use of cookies. <a href="privacy-policy.html">Learn more</a></p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--sm btn--primary" id="cookieAccept">Accept</button>
+        <button class="btn btn--sm btn--ghost" id="cookieDecline">Decline</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="js/main.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+  <script type="module">
+    import { initTimeline } from './js/three-timeline.js';
+    initTimeline('timelineCanvas', 'timelineSection');
+  </script>
+
+</body>
+</html>
